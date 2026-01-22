@@ -1,0 +1,19 @@
+.main_container {
+  max-width: 1200px;
+}
+
+.films_grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px,  1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+
+@media (max-width: 768px) {
+  .films_grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+  }
+
+}
